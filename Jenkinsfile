@@ -12,7 +12,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     url: 'https://github.com/Preethi0706/Maven-CI.git',
-                    credentialsId: 'github-token'
+                    credentialsId: 'github-token-jenkins'
             }
         }
 
