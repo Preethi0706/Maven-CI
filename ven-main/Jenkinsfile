@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Preethi0706/Maven-CI/tree/main/ven-main',
+                    url: 'https://github.com/Preethi0706/Maven-CI/tree/main/ven-main/Jenkinsfile',
                     credentialsId: 'github-token'
             }
         }
